@@ -1,0 +1,39 @@
+.layout {
+  display: flex;
+  min-height: 100svh;
+  background: var(--bg);
+}
+
+.layout__main {
+  flex: 1 1 auto;
+  min-width: 0; /* lets wide tables scroll instead of stretching the page */
+  box-sizing: border-box;
+  padding: 32px 40px 48px;
+  outline: none;
+}
+
+/* Hidden until focused with the keyboard */
+.layout__skip {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 20;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+}
+
+.layout__skip:focus {
+  top: 12px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .layout__main {
+    padding: 20px 16px 32px;
+  }
+}

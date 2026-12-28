@@ -1,0 +1,47 @@
+.vlist {
+  position: relative;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* Each row paints on its own; the browser can skip work for the rest of the page */
+  contain: strict;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.vlist:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.vlist__spacer {
+  position: relative;
+  width: 100%;
+}
+
+.vlist__window {
+  position: absolute;
+  inset: 0 0 auto 0;
+  will-change: transform;
+}
+
+.vlist__row {
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.vgrid__window {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: grid;
+  padding: 16px;
+  box-sizing: border-box;
+  will-change: transform;
+}
+
+.vlist__empty {
+  margin: 0;
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
