@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+:root {
+  /* Colors */
+  --bg: #eef0ee;
+  --surface: #ffffff;
+  --border: #c3ccca;
+  --text: #1b2422;
+  --text-strong: #1b2422;
+  --text-muted: #55625f;
+  --accent: #0e6464;
+  --accent-hover: #0a4a4a;
+  --accent-soft: #d5ece9;
+
+  /* Left menu */
+  --sidebar-width: 248px;
+  --sidebar-bg: #1b2422;
+  --sidebar-text: #c5d1ce;
+  --sidebar-text-strong: #ffffff;
+  --sidebar-muted: #8a9693;
+  --sidebar-hover: #253230;
+  --sidebar-active: #2c3936;
+  --sidebar-accent: #7fc4be;
+
+  /* Type */
+  --sans: 'IBM Plex Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+code {
+  font-family: var(--mono);
+}
