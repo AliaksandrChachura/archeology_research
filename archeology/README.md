@@ -32,6 +32,18 @@ Choose a page in the left menu. Each page also has its own address.
 | Periods timeline | `#/periods` | Placeholder |
 | Jar reconstruction | `#/vessels` | Placeholder |
 
+### What each section is for
+
+The sections follow the path from excavation site to reconstructed jar. For the placeholder pages, this describes the planned design.
+
+- **Sites map**: the starting point. Shows all excavation sites on a map and in a table, with each site's period, status and number of contexts, sherds and vessels. Use it to compare sites or add a new one.
+- **Layers & contexts**: the record of what was dug in each trench. A *context* is one layer or feature in the ground, such as a floor or a pit. A section drawing shows the layers by depth, with later layers on top. Each context has a record with its depth, soil colour, period, description, links to neighbouring contexts and the finds from it.
+- **Finds catalog**: the list of everything found, mainly *sherds* (pieces of broken pottery). Use it to search and filter finds, and to pick out the sherds that belong to the same jar so they can be grouped into a *vessel*.
+- **Periods timeline**: shows when each site was in use, from the Neolithic to the Medieval period. Period dates can be edited, because they differ by region. Selecting a period shows its contexts and vessels.
+- **Jar reconstruction**: rebuilds the shape of a whole jar from its grouped sherds. You draw the jar's profile (its side outline), check the measurements and 3D preview, then export the profile or a script that builds the jar in Blender, a 3D modelling program.
+
+### What works now
+
 In the **Finds catalog** you can:
 
 - search by code, type, fabric, site, context, period or vessel; several words narrow the search
